@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Quiz App</title>
+<link rel="stylesheet" href="third.css">
+</head>
+<body>
+
+  <div class="quiz-box" id="quizBox">
+    <h1>Quick Quiz</h1>
+
+    <div id="quizContent">
+      <p id="questionText"></p>
+      <div id="optionsContainer"></div>
+      <button id="nextBtn" onclick="nextQuestion()" style="display:none;">Next</button>
+    </div>
+
+    <div id="resultContent" style="display:none;">
+      <h2 id="scoreText"></h2>
+      <p id="remarkText"></p>
+    </div>
+  </div>
+
+  <script src="third.js"></script>
+</body>
+</html>
